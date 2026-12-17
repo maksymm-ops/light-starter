@@ -21,6 +21,7 @@
 - Task: —
 - Done when: —
 - Must not change: —
+- Progress: — <!-- N/M · stage; long tasks only. Closed stages go to archive.md -->
 
 ### Checklist
 

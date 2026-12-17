@@ -4,7 +4,7 @@ Small design and web tasks: Figma sections, fixes, one page of an existing proje
 
 ## Every new chat
 
-1. Read `PROJECT.md` (Quick context and Now; the whole file is fine while it is short). Open `DESIGN.md`, `REFERENCES.md` or `materials/` only when Quick context is not enough for the task.
+1. Read only `PROJECT.md` → `Quick context` and `Now`: first list its headings with line numbers (`grep -n "^#" PROJECT.md`), then read just those line ranges (Read with offset/limit). Never read the whole file unless it is under ~3 KB. `Decisions`, `archive.md`, `DESIGN.md`, `REFERENCES.md` or `materials/` only when the task needs them. A handoff note already has the state: then read just what it lists.
 2. One result = one chat. When a result is accepted, update memory (below) and suggest a new chat for the next task.
 3. If `inbox/` has files, say so in one line and offer to process them; do not process unasked.
 
@@ -13,6 +13,7 @@ Small design and web tasks: Figma sections, fixes, one page of an existing proje
 - **Micro (default):** one result, one main skill, one sufficient check, no research, no sub-agents. Read the minimum; stop after the check passes.
 - **Start of a new site or a big new part:** unless the materials already answer it, ask up to 5 short questions first (goal, audience, what must not change, done when), then write memory. Not for Micro tasks.
 - **Standard:** several steps or several screens. Write 1–3 "done when" lines, what must not change, and a short checklist in `PROJECT.md` → `Now`; tick items as they are done.
+- **Long (more than a day or 3 chats, e.g. a multi-screen audit):** Standard, plus: keep `Now` → `Progress` current (`N/M · stage`); answer status questions from it in one line, no re-scan, and never open a new chat just to ask it. When a stage closes, move its checklist, snapshots and closed Found items to `archive.md` (linked from Links); keep `PROJECT.md` under ~8 KB. Before scaling a repeated output (cards, screens, report rows), get one finished unit approved in its final presentation form, not just its content.
 - **Too big:** a full multi-page live site, logins, payments or a CMS → recommend moving to the big pack (`site-starter`) and stop.
 
 ## Memory (update in the same reply, only when something durable appeared; a result still under review changes nothing until Max accepts it: before «принято» touch only `Found` and open questions, never ticks, decisions or rules)
@@ -52,9 +53,8 @@ One check, then stop: desktop 1280 px, plus one phone width only if the layout c
 
 ## Global lessons
 
-A lesson for all projects: propose it to Max in one line; never edit global files on your own.
+A lesson for all projects: propose it to Max in one line; never edit global files on your own. Retrospective only when Max asks («сделай ретро»): the global `retro` skill (reads the logs by script; never quotes client data or secrets).
 
 ## Coded sites only
 
-- Retrospective only when Max asks: review only this project's own session logs (via a chat-to-md export; never read or quote client data or secrets) for checks that found nothing, tokens spent re-reading context, and set-up that came late; write the result under `Found (waiting for Max)`.
 - Applies to coded sites (HTML concept, a page of an existing project), not Figma-only projects: after the first finished page, ask Max once whether to set up a free preview deploy for a real-phone check. Setup, any push and each later redeploy need his separate yes. Treat the link as public: noindex, no unreleased client material or secrets.
