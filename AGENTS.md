@@ -42,7 +42,7 @@ Memory looks outdated → fix it now and say so in the report. Never invent clie
 | --- | --- |
 | Sections or pages in Figma | Read and follow `.claude/skills/figma-sections/SKILL.md` (it runs the global `figma-page-from-system`: kit scan, block plan with Max's OK, copies, scripted checks) |
 | Edit a page of an existing project | Code path from `PROJECT.md` → Links. That repo's own rules win. Smallest change, one browser check (`chrome_devtools`), local checkpoint commit first if it has Git; never push unasked |
-| Quick HTML concept | One self-contained file in `out/`, skill `frontend-design` (keep its planning internal). Placeholder art (simple SVG or blocks) is fine; generate images only if asked. Copy you invent is marked as such in the report |
+| Quick HTML concept | One self-contained file in `out/`, skill `frontend-design` (keep its planning internal). When the screen needs imagery, generate it first (global image rules); no SVG or block stand-ins. Copy you invent is marked as such in the report |
 | Design system from approved screens | Build it in Figma (not code): follow `figma-sections` → "Design system"; `project-design-workflow` only to sort sources first |
 
 Global skills by name only at the step that needs them (copy `copywriting`/`better-writing`, redesign `impeccable`, inspiration Max's library first). Images: global fal rules.
