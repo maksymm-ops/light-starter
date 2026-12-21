@@ -48,7 +48,7 @@ After each piece check that it still runs (paths, start command, tests if any). 
 
 ## 5. One set of rules, then memory
 
-- Copy old rules files to `archive/` with the date first, then merge into one `AGENTS.md`; root `CLAUDE.md` = `@AGENTS.md`, and no second `.claude/CLAUDE.md`. A rule for one part stays in a short `AGENTS.md` inside that part.
+- Copy old rules files to `archive/` with the date first, under names agents do not load as rules (`AGENTS-old.md`, never `AGENTS.md` / `CLAUDE.md`), then merge into one `AGENTS.md`; root `CLAUDE.md` = `@AGENTS.md`, and no second `.claude/CLAUDE.md`. A rule for one part stays in a short `AGENTS.md` inside that part.
 - Order inside `AGENTS.md`: the style card at the top (design projects; global rule), then pack rules, then a `## Project rules` section with everything specific to this project (a later template update keeps it).
 - No dead pointers: a pack rule that points to a file, folder or skill the project does not have → copy the file in or drop the rule.
 - Skills and reference sources: leave them to Max's global rules; name only what this project really differs in.
