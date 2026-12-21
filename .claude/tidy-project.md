@@ -35,7 +35,7 @@ Names, sizes and first lines only; skip dependencies and build output. Find dupl
 Turn the rules into a list of facts ("run it like this", "never do that"). Compare them with each other, with the pack's rules, with Max's global rules and with what is really in the folder. A conflict is: two versions of one rule, a general rule that belongs to one part, or a rule about something that no longer exists (a missing file, folder or skill).
 
 - The project's confirmed practice beats a pack default (widths, folders, file roles): write only the project's version, no question.
-- What the files themselves prove (there is code, a folder is gone) is fixed without a question.
+- What the files themselves prove (there is code, a folder is gone) is fixed without a question. A decision that was later reopened gets a new entry in the log saying so.
 - Everything else = one question with options and a recommendation, asked one at a time. Do not choose yourself; a file date does not show which is current. Until answered, keep both, marked «⚠ conflict».
 
 ## 3. Plan, then Max's OK
