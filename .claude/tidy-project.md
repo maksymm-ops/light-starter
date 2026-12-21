@@ -6,7 +6,7 @@ Goal: the same work, no lost file or decision, one set of rules. No code rewrite
 
 ## 0. Protect secrets, then checkpoint (this order)
 
-1. Find secret files **by name only**, never open them: `.env*`, `*.key`, `*.pem`, `*.p12`, `*.pfx`, `secrets/`, `credentials*`, `*service-account*`.
+1. Find secret files **by name only**, never open them: `.env*`, `*.key`, `*.pem`, `*.p12`, `*.pfx`, `secrets/`, `credentials*`, `*service-account*`, `.mcp.json` (often holds keys).
 2. **Before any `git add`**, append to `.gitignore` (create it if missing, keep its lines): the patterns above plus `node_modules/`, `dist/`, `build/`.
 3. Git already there: check `git ls-files` for names like the above. If a secret is already tracked, stop and tell Max the path: removing it from history and changing the key are his decision.
 4. Git already there: `git switch -c tidy`. No Git: `git init`.
